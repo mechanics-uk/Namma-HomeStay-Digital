@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma-HomeStay</string>
+    <string name="splash_tagline">Your Rural Homestay Portal</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_title">Welcome, Host!</string>
+    <string name="welcome_message">Manage your homestay, delight your guests, and share the beauty of your village with the world.</string>
+    <string name="nav_profile">My Home Profile</string>
+    <string name="nav_profile_desc">Upload photos &amp; verify amenities</string>
+    <string name="nav_menu">Daily Menu</string>
+    <string name="nav_menu_desc">Update today\'s dinner specials</string>
+    <string name="nav_inquiry">Inquiry Box</string>
+    <string name="nav_inquiry_desc">View traveler messages &amp; call</string>
+    <string name="nav_guide">Local Guide</string>
+    <string name="nav_guide_desc">Secret spots near your homestay</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">My Home Profile</string>
+    <string name="upload_photos">Upload Photos</string>
+    <string name="photo_room">Room Photo</string>
+    <string name="photo_toilet">Toilet Photo</string>
+    <string name="photo_farm">Farm / Surroundings</string>
+    <string name="tap_to_upload">Tap to upload</string>
+    <string name="verification_checklist">Verification Checklist</string>
+    <string name="check_cleanliness">Cleanliness Maintained</string>
+    <string name="check_water">Clean Drinking Water Available</string>
+    <string name="check_wifi">WiFi Available</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="profile_saved">Profile saved successfully!</string>
+
+    <!-- Daily Menu Screen -->
+    <string name="menu_title">Daily Menu</string>
+    <string name="todays_specials">Today\'s Dinner Specials</string>
+    <string name="menu_hint">e.g., Akki Rotti, Bamboo Shoot Curry, Ragi Mudde</string>
+    <string name="save_menu">Save Menu</string>
+    <string name="menu_saved">Menu updated successfully!</string>
+    <string name="last_updated">Last updated: %1$s</string>
+
+    <!-- Inquiry Box -->
+    <string name="inquiry_title">Inquiry Box</string>
+    <string name="no_inquiries">No inquiries yet. Travelers will reach out soon!</string>
+    <string name="call">Call</string>
+
+    <!-- Local Guide -->
+    <string name="guide_title">Local Guide</string>
+    <string name="secret_spots">Secret Spots Nearby</string>
+</resources>

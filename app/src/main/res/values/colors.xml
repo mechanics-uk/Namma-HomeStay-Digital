@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary: Warm Forest Green -->
+    <color name="primary">#2E7D32</color>
+    <color name="primary_variant">#1B5E20</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#A5D6A7</color>
+    <color name="on_primary_container">#1B5E20</color>
+
+    <!-- Secondary: Earthy Brown -->
+    <color name="secondary">#795548</color>
+    <color name="secondary_variant">#5D4037</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#D7CCC8</color>
+    <color name="on_secondary_container">#3E2723</color>
+
+    <!-- Tertiary: Warm Orange -->
+    <color name="tertiary">#E65100</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="tertiary_container">#FFCC80</color>
+    <color name="on_tertiary_container">#BF360C</color>
+
+    <!-- Background & Surface -->
+    <color name="background">#FFF8E1</color>
+    <color name="on_background">#3E2723</color>
+    <color name="surface">#FFFDE7</color>
+    <color name="on_surface">#3E2723</color>
+    <color name="surface_variant">#F5F0E1</color>
+    <color name="on_surface_variant">#5D4037</color>
+
+    <!-- Utility -->
+    <color name="error">#B71C1C</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="outline">#8D6E63</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="splash_background">#1B5E20</color>
+    <color name="warm_cream">#FFF8E1</color>
+    <color name="status_bar_color">#1B5E20</color>
+    <color name="divider">#D7CCC8</color>
+
+    <!-- Navigation Card Colors -->
+    <color name="card_profile">#E8F5E9</color>
+    <color name="card_menu">#FFF3E0</color>
+    <color name="card_inquiry">#EFEBE9</color>
+    <color name="card_guide">#F1F8E9</color>
+</resources>
